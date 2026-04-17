@@ -1,0 +1,17 @@
+EXPENSE TRACKER ANALYSIS REPORT
+========================================
+
+OVERVIEW:
+total_records: 1000
+date_range:
+  start: 2023-01-01
+  end: 2024-04-17
+categories: 8
+payment_methods: 5
+total_expense: 2930824.6
+total_income: 3577580.1300000004
+net_savings: 646755.5300000003
+avg_expense_per_transaction: 3326.702156640182
+avg_income_per_transaction: 30063.698571428573
+
+KEY INSIGHTS:
