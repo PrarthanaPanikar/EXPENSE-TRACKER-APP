@@ -288,10 +288,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Contact
 
-For questions or suggestions, please:
-- Create an issue on GitHub
+For questions or suggestions, please
 - Connect on LinkedIn
-- Email: your.email@example.com
+- Email: prarthanapanikar@gmail.com
 
 ---
 
